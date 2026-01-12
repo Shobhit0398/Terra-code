@@ -1,0 +1,10 @@
+# Ignore the local terraform directory (the big providers)
+.terraform/
+
+# Ignore state files (they contain secrets and shouldn't be in Git)
+*.tfstate
+*.tfstate.backup
+
+# Ignore lock files and variables
+.terraform.lock.hcl
+*.tfvars
